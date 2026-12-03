@@ -227,3 +227,14 @@ See the individual notebooks for preprocessing, model training, evaluation, and 
 Integrated analysis of pharmacogenomics, polygenic risk scores, biomedical knowledge graphs, and single-cell and spatial transcriptomics to evaluate evidence for precision medicine decisions.
 
 **[View Report (PDF)](BIOT6900_Portfolio%20Deliverable%202_jh.pdf)**
+
+### Module 11: Multimodal Fusion for Breast Cancer
+
+Compared genomics, pathology image embeddings, and clinical variables using six prediction strategies: three single-modality models, late fusion, early fusion, and joint fusion.
+
+- **Model performance:** Early fusion (AUC 0.843) and joint fusion (approximately 0.850) outperformed the best single-modality model (AUC 0.670).
+- **Subgroup analysis:** Evaluated performance across simulated PAM50-like breast cancer subtypes.
+- **Missing modality:** Compared model robustness when pathology imaging was unavailable.
+- **Limitation:** Results are based on synthetic data, not real TCGA-BRCA patient outcomes.
+
+**Files:** [Jupyter Notebook](module11_assignment.ipynb) | [Report (PDF)](BIOT6900_Module11_Report_jh.pdf)
