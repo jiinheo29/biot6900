@@ -238,3 +238,11 @@ Compared genomics, pathology image embeddings, and clinical variables using six 
 - **Limitation:** Results are based on synthetic data, not real TCGA-BRCA patient outcomes.
 
 **Files:** [Jupyter Notebook](module11_assignment.ipynb) | [Report (PDF)](BIOT6900_Module11_Report_jh.pdf)
+
+### Portfolio Deliverable 3: Clinical AI and Multimodal Integration
+
+**Report:** [Portfolio Deliverable 3 (PDF)](BIOT6900_Portfolio%20Deliverable%203_jh.pdf)
+
+**Modules 9–12:** Clinical NLP and EHR feature extraction, pathology image classification and explainability, multimodal outcome prediction, and clinical risk stratification.
+
+The report summarizes model performance, data leakage, shortcut learning, subgroup evaluation, and limitations for clinical application.
