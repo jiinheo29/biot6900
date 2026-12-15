@@ -239,6 +239,15 @@ Compared genomics, pathology image embeddings, and clinical variables using six 
 
 **Files:** [Jupyter Notebook](module11_assignment.ipynb) | [Report (PDF)](BIOT6900_Module11_Report_jh.pdf)
 
+### Module 12: Clinical Risk Stratification and Trial Design
+
+- **Dataset:** TCGA-OV ovarian cancer cohort (595 patients, 359 observed events).
+- **Risk stratification:** Developed an exploratory age- and stage-based risk signature and evaluated low-, intermediate-, and high-risk groups using Kaplan–Meier survival analysis and a log-rank test.
+- **Trial design:** Compared risk-based enrollment strategies and selected stratified randomization to balance baseline risk across treatment arms.
+- **Sample size estimation:** Estimated approximately 247 events and 514–515 participants under an assumed hazard ratio of 0.70.
+- **Enrollment simulation:** Modeled recruitment across 20 clinical sites, with a median enrollment duration of 17.2 months.
+- **Key takeaway:** Distinguished prognostic risk stratification from prediction of treatment benefit and explored how risk signatures can inform clinical trial design.
+
 ### Portfolio Deliverable 3: Clinical AI and Multimodal Integration
 
 **Report:** [Portfolio Deliverable 3 (PDF)](BIOT6900_Portfolio%20Deliverable%203_jh.pdf)
