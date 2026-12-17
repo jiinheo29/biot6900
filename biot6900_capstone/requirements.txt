@@ -1,0 +1,11 @@
+# Dependencies for data preparation and downstream Jupyter analysis.
+# DELPHI inference has a separate environment and is not covered here.
+# Tested project data/results were generated in the author's local environment;
+# these compatible version ranges are not a verified lockfile.
+numpy>=1.24,<2.0
+pandas>=2.0,<2.3
+scipy>=1.10,<1.15
+matplotlib>=3.7,<3.10
+jupyterlab>=4.0,<5.0
+ipykernel>=6.25,<7.0
+ipython>=8.12,<9.0
