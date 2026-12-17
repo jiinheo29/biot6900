@@ -51,7 +51,7 @@ python -m pip install -r requirements.txt
 python -m ipykernel install --user --name biot6900-capstone --display-name "Python (BIOT6900 Capstone)"
 ```
 
-Choose the **Python (BIOT6900 Capstone)** kernel in Jupyter. The notebooks currently define the project path as `Path.home() / "biot6900_capstone"`; place the folder at `~/biot6900_capstone` or update the `PROJECT_ROOT` / `ROOT` variable at the start of each notebook to match its actual location. This is especially important if the project is stored inside an existing GitHub repository.
+The notebooks automatically resolve the project directory from the current working directory. Launch Jupyter from the `biot6900_capstone` directory, or from its `notebooks/` subdirectory. No manual path configuration is required.
 
 ## Reproduce the analysis
 
@@ -65,13 +65,13 @@ Choose the **Python (BIOT6900 Capstone)** kernel in Jupyter. The notebooks curre
 
 2. **Exploratory analysis:** Run `notebooks/01_exploratory_analysis.ipynb`.
 
-3. **Saved prediction outputs:** The three `delphi_input_pred_*.csv` files listed above are the archived predictions used for the one-hot PSR, AbLang-CNN PSR, and SEC comparisons. `notebooks/02_delphi_predictions.ipynb` documents the original DELPHI exploration and inference workflow; **do not use Restart & Run All on notebook 02 as a clean-environment reproduction step**. Some cells invoke an external `~/delphi` repository and checkpoints and can fail or attempt inference. The supplied `analysis_dataset.csv` supports the downstream workflow without rerunning those cells.
+3. **Saved prediction outputs:** The three `delphi_input_pred_*.csv` files are archived predictions from pretrained DELPHI models (one-hot PSR, AbLang-CNN PSR, and SEC). Run `notebooks/02_delphi_predictions.ipynb` with `RUN_INFERENCE = False`. This reproduces the analysis using saved predictions without requiring DELPHI checkpoints or rerunning model inference.
 
 4. **Statistical analysis:** Run `notebooks/03_statistical_analysis.ipynb`, using the archived `analysis_dataset.csv` and other included inputs.
 
 5. **Candidate prioritization:** Run `notebooks/04_candidate_prioritization.ipynb`. It recalculates Pareto sets, checks neutralization annotations against the raw table, compares PSR models, and exports tables and figures.
 
-**Important:** The notebooks are not yet fully location-independent or validated in a fresh environment. Their saved outputs document the completed local analysis; successful installation of `requirements.txt` alone does not guarantee that all notebooks will run unchanged from a nested GitHub directory.
+**Reproducibility verified:** All four notebooks were successfully executed in a fresh Python 3.11 Conda environment using a clean GitHub clone, the included processed datasets and archived DELPHI predictions, and a separately supplied CoV-AbDab raw CSV. The analysis reproduced the reported cohort counts and candidate prioritization results. Fresh DELPHI model inference was not performed.
 
 ## Methods and interpretation
 
