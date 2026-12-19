@@ -137,7 +137,7 @@ This module uses Neo4j and NetworkX to integrate ovarian cancer multi-omics resu
 - `my_knowledge_graph.png` — Knowledge graph visualization
 - `nodes.csv` — Exported graph nodes
 - `edges.csv` — Exported graph relationships
-- `biomarker_rankings.csv` — Ranked biomarker candidates
+- `module-outputs/biomarker_rankings.csv` — Ranked biomarker candidates
 
 #### Limitations
 The graph includes a limited set of ovarian cancer genes, and some biological relationships require further verification. The drug repurposing results are intended for hypothesis generation rather than evidence of clinical efficacy.
