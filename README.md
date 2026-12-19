@@ -2,33 +2,30 @@
 
 **Jiin Heo · M.S. Biotechnology · Northeastern University**
 
-Course portfolio covering multi-omics target discovery, genomic
-interpretation, multimodal modeling, and antibody candidate prioritization.
+This portfolio brings together my work in multi-omics target discovery, genomic interpretation, and multimodal modeling. My capstone applies sequence-based modeling to a discovery decision: which antibodies to test next.
 
 ## Featured capstone · Beyond Neutralization Breadth
 
 **How much does an antibody shortlist change when you switch the prediction model?**
 
-I combined reported SARS-CoV-2 neutralization data with sequence-based
-developability predictions and compared two models for predicting
-nonspecific binding. With the candidate pool and SEC scores held fixed,
-the two models shortlisted 4 and 9 antibodies, with 3 in common.
+I combined reported SARS-CoV-2 neutralization data with sequence-based predictions for two developability assays. With the same 73 eligible antibodies and the same size-exclusion chromatography (SEC) scores, two models for nonspecific binding yielded shortlists of **4 and 9 antibodies, with 3 in common**.
 
-[Explore the capstone and notebooks](./biot6900_capstone)
+[Explore the capstone, notebooks, and figures](./biot6900_capstone)
 
-## Course portfolio
+## Course portfolios
 
-| Part | What I investigated | Deliverable |
+| Portfolio | Analysis | Report |
 | --- | --- | --- |
-| **I · Multi-Omics Target Discovery** | Integrated ovarian cancer multi-omics evidence and examined how sequence-based tractability scores changed target rankings. | [Part I report](./BIOT6900_Portfolio%20Deliverable%201_jh.pdf) |
-| **II · Genomics & Precision Medicine** | Compared CYP2C9 variant predictions and used graph and single-cell analyses to explore the biological context of candidate targets. | [Part II report](./BIOT6900_Portfolio%20Deliverable%202_jh.pdf) |
-| **III · Multimodal Modeling & Validation** | Compared ways to combine clinical, imaging, and genomic inputs and evaluated how missing inputs and data leakage affected model performance across course exercises. | [Part III report](./BIOT6900_Portfolio%20Deliverable%203_jh.pdf) |
+| **I · Multi-Omics Target Discovery** | Integrated ovarian cancer RNA, protein, and mutation data. Used ESM-C to reassess target rankings and AlphaFold to examine structural confidence and binding pockets for KRAS and PIK3CA. | [Part I PDF](./BIOT6900_Portfolio%20Deliverable%201_jh.pdf) |
+| **II · Genomics & Precision Medicine** | Compared CYP2C9 variant predictions, assessed polygenic risk score portability using simulated outcomes, and explored target context with a knowledge graph and single-cell and spatial transcriptomics. | [Part II PDF](./BIOT6900_Portfolio%20Deliverable%202_jh.pdf) |
+| **III · Clinical AI & Multimodal Integration** | Compared clinical, imaging, and genomic models and examined data leakage, shortcut learning, and missing inputs. A separate analysis explored how baseline risk could inform trial stratification. | [Part III PDF](./BIOT6900_Portfolio%20Deliverable%203_jh.pdf) |
 
 ## Module notes
 
 <details>
+<summary>Browse Modules 1–12</summary>
 
-## Module 1: Environment Setup & Database Queries
+### Module 1: Environment Setup & Database Queries
 
 **Overview:**  
 Set up and verified the computational environment for BIOT 6900, including Python, conda, Git, and BioPython. Practiced retrieving and interpreting biological information from public databases.
@@ -45,7 +42,7 @@ Completed Parts A–C of the assignment.
 **Issues:**  
 No major issues were reported during the original assignment.
 
-## Module 2: Disease and Data Exploration
+### Module 2: Disease and Data Exploration
 
 **Overview:**  
 Completed the Module 2 assignment.
@@ -56,7 +53,7 @@ Completed the Module 2 assignment.
 
 **Issues:** No specific execution issues documented.
 
-## Module 3: Protein Language Models
+### Module 3: Protein Language Models
 
 **Overview:**  
 Explored protein language models through sequence conservation, masked amino acid prediction, embeddings, and variant scoring.
@@ -68,7 +65,7 @@ Worked with a synthetic toy protein model to understand how sequence-based model
 
 **Issues:** No major issues were reported.
 
-## Module 4: Structure Prediction & Druggability
+### Module 4: Structure Prediction & Druggability
 
 **Disease:** High-grade serous ovarian cancer (`ov`)
 
@@ -83,7 +80,7 @@ Worked with a synthetic toy protein model to understand how sequence-based model
 
 **Issues:** No execution failures reported.
 
-## Module 5: CYP2C9 Variant Interpretation
+### Module 5: CYP2C9 Variant Interpretation
 
 **Gene:** CYP2C9  
 **AlphaGenome Atlas:** Live analysis, 36 variants scored.
@@ -95,9 +92,9 @@ CYP2C9 was selected because the gene allocation list could not be located on Can
 - `pgx_classified_CYP2C9.csv`
 - `BIOT6900_Module5_Report_jh.pdf`
 
-The `data/` directory is not committed. The API key is loaded from the environment rather than stored in the notebook.
+The API key is loaded from the environment.
 
-### Limitations and Troubleshooting
+#### Limitations and Troubleshooting
 
 **Calibration:**  
 Calibration was not possible because only eight variants retained both a clinical label and a CADD score after the 0.15 frequency filter (1 P/LP and 7 B/LB). Every score band contained fewer than 10 variants. A second gene was not pooled, and all 22 VUS remained classified as VUS.
@@ -108,7 +105,7 @@ The supplied Atlas code merged scores using `rsid`, which caused duplicate rows 
 **Atlas coverage limitations:**  
 The Atlas query supports SNVs only and could not score the frameshift deletion `chr10:g.94949282del`. Two records with identical reference and alternate alleles (`chr10:g.94942290C>C` and `chr10:g.94981296A>A`) also failed. These may represent star-allele records, although their mapping was not independently confirmed.
 
-## Module 6: PRS Portability Across Ancestry Groups
+### Module 6: PRS Portability Across Ancestry Groups
 
 **Disease:** Alzheimer's Disease
 
@@ -116,42 +113,17 @@ This analysis evaluates the portability of a European-derived polygenic risk sco
 
 The analysis includes allele harmonization, PRS calculation, ancestry-specific distribution shifts, discrimination, calibration, and incremental predictive value beyond age.
 
-### Key Files
-- `BIOT6900_Module6_Part3_Graded_Starter(1).ipynb` — Analysis notebook
+#### Key Files
+- `BIOT6900_Module6_Part3_Graded_Starter.ipynb` — Analysis notebook
 - `BIOT6900_Module6_Report_jh.pdf` — Final report
 
-### Reproducibility
-1. Open the Module 6 notebook in Jupyter.
-2. Set `USE_DEMO = False`.
-3. Ensure the required input data files are available.
-4. Run **Kernel → Restart & Run All**.
-5. Confirm that Section 2 displays `source: REAL` and file checksums.
-
-**Note:** Genotype and PRS input data are real, but Alzheimer's disease case/control labels are simulated. The reported predictive performance is illustrative and not clinically validated.
-
-## Portfolio Deliverable 1: Multi-Omics Target Discovery
-
-**Disease:** Ovarian Cancer
-
-This portfolio integrates three computational analyses to prioritize potential therapeutic targets.
-
-- **Module 2:** Multi-omics integration of RNA, protein, and mutation data.
-- **Module 3:** ESM-C protein language model-based druggability assessment and target re-ranking.
-- **Module 4:** AlphaFold structural confidence and binding-pocket analysis of KRAS and PIK3CA.
-
-### Key Files
-- `BIOT6900_Portfolio Deliverable 1_jh.pdf` — Final portfolio report
-- `targets_ov.csv` — Multi-omics target ranking
-- `targets_ov_w3.csv` — Druggability-informed target ranking
-- Module 2–4 notebooks and associated figures
-
-## Module 7: Knowledge Graphs for Biomedical Data Integration
+### Module 7: Knowledge Graphs for Biomedical Data Integration
 
 **Disease:** Ovarian Cancer
 
 This module uses Neo4j and NetworkX to integrate ovarian cancer multi-omics results with genes, biological pathways, clinical phenotypes, drugs, and genetic variants.
 
-### Key Results
+#### Key Results
 - Constructed a knowledge graph with 24 nodes and 29 relationships.
 - Integrated seven ovarian cancer-associated genes from Module 2.
 - Identified three drug-target connections: Alpelisib–PIK3CA, Gefitinib–EGFR, and Trastuzumab–ERBB2.
@@ -159,7 +131,7 @@ This module uses Neo4j and NetworkX to integrate ovarian cancer multi-omics resu
 - Identified five communities, including cell-cycle regulation, ERBB signaling, and PI3K/AKT signaling.
 - Explored a cross-disease drug repurposing path involving Fulvestrant, ESR1, breast cancer, and ovarian cancer.
 
-### Files
+#### Files
 - `BIOT6900_Module7_Starter.ipynb` — Completed knowledge graph analysis
 - `BIOT6900_Module7_Report_jh.pdf` — Final report and biological interpretation
 - `my_knowledge_graph.png` — Knowledge graph visualization
@@ -167,41 +139,13 @@ This module uses Neo4j and NetworkX to integrate ovarian cancer multi-omics resu
 - `edges.csv` — Exported graph relationships
 - `biomarker_rankings.csv` — Ranked biomarker candidates
 
-### Limitations
+#### Limitations
 The graph includes a limited set of ovarian cancer genes, and some biological relationships require further verification. The drug repurposing results are intended for hypothesis generation rather than evidence of clinical efficacy.
 
-### Tools
+#### Tools
 Python, pandas, NetworkX, Neo4j AuraDB, Cypher
 
-## Module 9: Clinical NLP and Outcome Prediction
-
-**Disease:** Acute Respiratory Failure
-
-This module uses a synthetic cohort of 400 patients to extract clinical features from patient notes and predict mortality. The main goal was to identify data leakage and evaluate how it affects model performance.
-
-### Key Results
-- Configured three early signals: hypoxemia, tachypnea, and increased work of breathing.
-- Identified three treatment-related leakage features: intubation, mechanical ventilation, and ICU transfer.
-- Detected `renal_replacement` as an additional hidden leakage feature.
-- Classified `lactate_not_clearing` as a potential early signal, depending on when it was measured.
-- Compared cross-validated AUROC before and after removing leakage:
-  - All features: **0.912**
-  - Declared leakage removed: **0.806**
-  - All leakage removed: **0.709**
-- After leakage removal, age, lactate, hypoxemia, and lactate_not_clearing were the most important predictors.
-
-### Files
-- `BIOT6900_Module9_Notebook3_Graded.ipynb` — Completed clinical NLP pipeline, model evaluation, and D1–D4 answers.
-
-### Limitations
-The dataset is synthetic, and clinical documentation may be less consistent in real patient records. The timing of repeated lactate measurements also needs to be considered when evaluating leakage.
-
-### Tools
-Python, pandas, scikit-learn, clinical NLP, cross-validation, permutation importance
-
-**Execution notes:** No unresolved execution issues.
-
-## Module 8: Single-Cell and Spatial Transcriptomics
+### Module 8: Single-Cell and Spatial Transcriptomics
 
 **Topic:** Integrating single-cell and spatial transcriptomics to investigate ERBB2 expression in breast cancer.
 
@@ -219,7 +163,35 @@ This project combined breast cancer scRNA-seq data from CELLxGENE Census with a 
 - `BIOT6900_Module8_Assignment_jh.ipynb`
 - `BIOT6900_Module8_Report_jh.pdf`
 
-## Module 10: Medical Imaging AI
+### Module 9: Clinical NLP and Outcome Prediction
+
+**Disease:** Acute Respiratory Failure
+
+This module uses a synthetic cohort of 400 patients to extract clinical features from patient notes and predict mortality. The main goal was to identify data leakage and evaluate how it affects model performance.
+
+#### Key Results
+- Configured three early signals: hypoxemia, tachypnea, and increased work of breathing.
+- Identified three treatment-related leakage features: intubation, mechanical ventilation, and ICU transfer.
+- Detected `renal_replacement` as an additional hidden leakage feature.
+- Classified `lactate_not_clearing` as a potential early signal, depending on when it was measured.
+- Compared cross-validated AUROC before and after removing leakage:
+  - All features: **0.912**
+  - Declared leakage removed: **0.806**
+  - All leakage removed: **0.709**
+- After leakage removal, age, lactate, hypoxemia, and lactate_not_clearing were the most important predictors.
+
+#### Files
+- `BIOT6900_Module9_Notebook3_Graded.ipynb` — Completed clinical NLP pipeline, model evaluation, and D1–D4 answers.
+
+#### Limitations
+The dataset is synthetic, and clinical documentation may be less consistent in real patient records. The timing of repeated lactate measurements also needs to be considered when evaluating leakage.
+
+#### Tools
+Python, pandas, scikit-learn, clinical NLP, cross-validation, permutation importance
+
+**Execution notes:** No unresolved execution issues.
+
+### Module 10: Medical Imaging AI
 
 **Topic:** Evaluating shortcut learning in a pathology image classifier.
 
@@ -237,20 +209,6 @@ This project fine-tuned a pretrained DenseNet121 on PathMNIST normal and tumour 
 **Files:**
 - `BIOT6900_Module10_Graded_Assignment.ipynb`
 - `BIOT6900_Module10_Report_jh.pdf`
-
-## Reproducibility
-
-The analyses were developed using Python and Jupyter notebooks in the `biot6900` environment.
-
-Module 8 includes a computationally intensive scVI integration step that was trained using an NVIDIA Tesla P100 GPU. Saved intermediate results may be required when reproducing the notebook without retraining the model. Module 10 was designed to run on a laptop CPU.
-
-See the individual notebooks for preprocessing, model training, evaluation, and visualization steps.
-
-### Portfolio Deliverable 2: Genomics & Precision Medicine
-
-Integrated analysis of pharmacogenomics, polygenic risk scores, biomedical knowledge graphs, and single-cell and spatial transcriptomics to evaluate evidence for precision medicine decisions.
-
-**[View Report (PDF)](BIOT6900_Portfolio%20Deliverable%202_jh.pdf)**
 
 ### Module 11: Multimodal Fusion for Breast Cancer
 
@@ -272,10 +230,16 @@ Compared genomics, pathology image embeddings, and clinical variables using six 
 - **Enrollment simulation:** Modeled recruitment across 20 clinical sites, with a median enrollment duration of 17.2 months.
 - **Key takeaway:** Distinguished prognostic risk stratification from prediction of treatment benefit and explored how risk signatures can inform clinical trial design.
 
-### Portfolio Deliverable 3: Clinical AI and Multimodal Integration
+**Files:** [Jupyter Notebook](./BIOT6900_Module12_Graded_ClinicalTrials.ipynb) | [Report (PDF)](./BIOT6900_Module12_Report_jh.pdf)
 
-**Report:** [Portfolio Deliverable 3 (PDF)](BIOT6900_Portfolio%20Deliverable%203_jh.pdf)
+</details>
 
-**Modules 9–12:** Clinical NLP and EHR feature extraction, pathology image classification and explainability, multimodal outcome prediction, and clinical risk stratification.
+## Reproducibility
 
-The report summarizes model performance, data leakage, shortcut learning, subgroup evaluation, and limitations for clinical application.
+The analyses were developed using Python and Jupyter notebooks in the `biot6900` environment.
+
+Module 8 includes a computationally intensive scVI integration step that was trained using an NVIDIA Tesla P100 GPU. Saved intermediate results may be required when reproducing the notebook without retraining the model. Module 10 was designed to run on a laptop CPU.
+
+See the individual notebooks for preprocessing, model training, evaluation, and visualization steps.
+
+See the [capstone README](./biot6900_capstone) for its inputs and run instructions.
