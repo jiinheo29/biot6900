@@ -27,11 +27,6 @@ the two models shortlisted 4 and 9 antibodies, with 3 in common.
 ## Module notes
 
 <details>
-<summary>Browse Modules 1–12</summary>
-
-<!-- Paste the existing module sections here. -->
-
-</details>
 
 ## Module 1: Environment Setup & Database Queries
 
