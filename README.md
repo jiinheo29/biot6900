@@ -1,8 +1,37 @@
+# BIOT 6900 | AI-Powered Biotech Workflows
 
-# BIOT 6900 · AI-Powered Biotech Workflows
+**Jiin Heo · M.S. Biotechnology · Northeastern University**
 
-**Name:** Jiin Heo  
-**Disease focus:** High-grade serous ovarian cancer (HGSOC)
+Course portfolio covering multi-omics target discovery, genomic
+interpretation, multimodal modeling, and antibody candidate prioritization.
+
+## Featured capstone · Beyond Neutralization Breadth
+
+**How much does an antibody shortlist change when you switch the prediction model?**
+
+I combined reported SARS-CoV-2 neutralization data with sequence-based
+developability predictions and compared two models for predicting
+nonspecific binding. With the candidate pool and SEC scores held fixed,
+the two models shortlisted 4 and 9 antibodies, with 3 in common.
+
+[Explore the capstone and notebooks](./biot6900_capstone)
+
+## Course portfolio
+
+| Part | What I investigated | Deliverable |
+| --- | --- | --- |
+| **I · Multi-Omics Target Discovery** | Integrated ovarian cancer multi-omics evidence and examined how sequence-based tractability scores changed target rankings. | [Part I report](./BIOT6900_Portfolio%20Deliverable%201_jh.pdf) |
+| **II · Genomics & Precision Medicine** | Compared CYP2C9 variant predictions and used graph and single-cell analyses to explore the biological context of candidate targets. | [Part II report](./BIOT6900_Portfolio%20Deliverable%202_jh.pdf) |
+| **III · Multimodal Modeling & Validation** | Compared ways to combine clinical, imaging, and genomic inputs and evaluated how missing inputs and data leakage affected model performance across course exercises. | [Part III report](./BIOT6900_Portfolio%20Deliverable%203_jh.pdf) |
+
+## Module notes
+
+<details>
+<summary>Browse Modules 1–12</summary>
+
+<!-- Paste the existing module sections here. -->
+
+</details>
 
 ## Module 1: Environment Setup & Database Queries
 
