@@ -16,9 +16,9 @@ I combined reported SARS-CoV-2 neutralization data with sequence-based predictio
 
 | Portfolio | Analysis | Report |
 | --- | --- | --- |
-| **I · Multi-Omics Target Discovery** | Integrated ovarian cancer RNA, protein, and mutation data. Used ESM-C to reassess target rankings and AlphaFold to examine structural confidence and binding pockets for KRAS and PIK3CA. | [Part I PDF](./BIOT6900_Portfolio%20Deliverable%201_jh.pdf) |
-| **II · Genomics & Precision Medicine** | Compared CYP2C9 variant predictions, assessed polygenic risk score portability using simulated outcomes, and explored target context with a knowledge graph and single-cell and spatial transcriptomics. | [Part II PDF](./BIOT6900_Portfolio%20Deliverable%202_jh.pdf) |
-| **III · Clinical AI & Multimodal Integration** | Compared clinical, imaging, and genomic models and examined data leakage, shortcut learning, and missing inputs. A separate analysis explored how baseline risk could inform trial stratification. | [Part III PDF](./BIOT6900_Portfolio%20Deliverable%203_jh.pdf) |
+| **I · Multi-Omics Target Discovery** | Integrated ovarian cancer RNA, protein, and mutation data. Used ESM-C to reassess target rankings and AlphaFold to examine structural confidence and binding pockets for KRAS and PIK3CA. | [Part I PDF](./portfolios/BIOT6900_Portfolio%20Deliverable%201_jh.pdf) |
+| **II · Genomics & Precision Medicine** | Compared CYP2C9 variant predictions, assessed polygenic risk score portability using simulated outcomes, and explored target context with a knowledge graph and single-cell and spatial transcriptomics. | [Part II PDF](./portfolios/BIOT6900_Portfolio%20Deliverable%202_jh.pdf) |
+| **III · Clinical AI & Multimodal Integration** | Compared clinical, imaging, and genomic models and examined data leakage, shortcut learning, and missing inputs. A separate analysis explored how baseline risk could inform trial stratification. | [Part III PDF](./portfolios/BIOT6900_Portfolio%20Deliverable%203_jh.pdf) |
 
 ## Module notes
 
@@ -76,7 +76,7 @@ Worked with a synthetic toy protein model to understand how sequence-based model
 **Files:**
 - `BIOT6900_Module4_Assignment.ipynb`
 - `structure_assessment_ov.csv`
-- `BIOT6900_Module4_Report_jh.pdf`
+- `module-reports/BIOT6900_Module4_Report_jh.pdf`
 
 **Issues:** No execution failures reported.
 
@@ -90,7 +90,7 @@ CYP2C9 was selected because the gene allocation list could not be located on Can
 **Files:**
 - `BIOT6900_Module5_Part3_Assignment.ipynb`
 - `pgx_classified_CYP2C9.csv`
-- `BIOT6900_Module5_Report_jh.pdf`
+- `module-reports/BIOT6900_Module5_Report_jh.pdf`
 
 The API key is loaded from the environment.
 
@@ -115,7 +115,7 @@ The analysis includes allele harmonization, PRS calculation, ancestry-specific d
 
 #### Key Files
 - `BIOT6900_Module6_Part3_Graded_Starter.ipynb` — Analysis notebook
-- `BIOT6900_Module6_Report_jh.pdf` — Final report
+- `module-reports/BIOT6900_Module6_Report_jh.pdf` — Final report
 
 ### Module 7: Knowledge Graphs for Biomedical Data Integration
 
@@ -133,7 +133,7 @@ This module uses Neo4j and NetworkX to integrate ovarian cancer multi-omics resu
 
 #### Files
 - `BIOT6900_Module7_Starter.ipynb` — Completed knowledge graph analysis
-- `BIOT6900_Module7_Report_jh.pdf` — Final report and biological interpretation
+- `module-reports/BIOT6900_Module7_Report_jh.pdf` — Final report and biological interpretation
 - `my_knowledge_graph.png` — Knowledge graph visualization
 - `nodes.csv` — Exported graph nodes
 - `edges.csv` — Exported graph relationships
@@ -161,7 +161,7 @@ This project combined breast cancer scRNA-seq data from CELLxGENE Census with a 
 
 **Files:**
 - `BIOT6900_Module8_Assignment_jh.ipynb`
-- `BIOT6900_Module8_Report_jh.pdf`
+- `module-reports/BIOT6900_Module8_Report_jh.pdf`
 
 ### Module 9: Clinical NLP and Outcome Prediction
 
@@ -208,7 +208,7 @@ This project fine-tuned a pretrained DenseNet121 on PathMNIST normal and tumour 
 
 **Files:**
 - `BIOT6900_Module10_Graded_Assignment.ipynb`
-- `BIOT6900_Module10_Report_jh.pdf`
+- `module-reports/BIOT6900_Module10_Report_jh.pdf`
 
 ### Module 11: Multimodal Fusion for Breast Cancer
 
@@ -219,7 +219,7 @@ Compared genomics, pathology image embeddings, and clinical variables using six 
 - **Missing modality:** Compared model robustness when pathology imaging was unavailable.
 - **Limitation:** Results are based on synthetic data, not real TCGA-BRCA patient outcomes.
 
-**Files:** [Jupyter Notebook](module11_assignment.ipynb) | [Report (PDF)](BIOT6900_Module11_Report_jh.pdf)
+**Files:** [Jupyter Notebook](module11_assignment.ipynb) | [Report (PDF)](module-reports/BIOT6900_Module11_Report_jh.pdf)
 
 ### Module 12: Clinical Risk Stratification and Trial Design
 
@@ -230,7 +230,7 @@ Compared genomics, pathology image embeddings, and clinical variables using six 
 - **Enrollment simulation:** Modeled recruitment across 20 clinical sites, with a median enrollment duration of 17.2 months.
 - **Key takeaway:** Distinguished prognostic risk stratification from prediction of treatment benefit and explored how risk signatures can inform clinical trial design.
 
-**Files:** [Jupyter Notebook](./BIOT6900_Module12_Graded_ClinicalTrials.ipynb) | [Report (PDF)](./BIOT6900_Module12_Report_jh.pdf)
+**Files:** [Jupyter Notebook](./BIOT6900_Module12_Graded_ClinicalTrials.ipynb) | [Report (PDF)](./module-reports/BIOT6900_Module12_Report_jh.pdf)
 
 </details>
 
